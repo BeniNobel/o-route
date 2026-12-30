@@ -1,0 +1,26 @@
+{
+  "name": "o-route",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm run build && wrangler dev",
+    "build": "vite build",
+    "build:watch": "vite build --watch",
+    "check": "tsc --noEmit && npm run build",
+    "deploy": "npm run check && wrangler deploy"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "6.0.1",
+    "@protomaps/basemaps": "^5.7.2",
+    "maplibre-gl": "^6.23.1",
+    "motion": "15.0.3",
+    "pmtiles": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/geojson": "^7946.0.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "wrangler": "^4.177.0"
+  }
+}
