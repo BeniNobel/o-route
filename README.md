@@ -2,7 +2,7 @@
 
 **O-Route** shows traffic events currently published by the City of Ottawa. Visitors can browse the events in English or French in a list beside a map.
 
-![O-Route desktop and mobile views](o-route-demo.png)
+![O-Route desktop and mobile views](frontend/o-route-demo.png)
 
 ## Features
 
