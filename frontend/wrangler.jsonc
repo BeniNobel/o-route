@@ -1,0 +1,16 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "o-route",
+  "main": "./worker/index.ts",
+  "compatibility_date": "2026-12-28",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+  },
+  "routes": [
+    {
+      "pattern": "o-route.beninobel.com",
+      "custom_domain": true,
+    },
+  ],
+}
